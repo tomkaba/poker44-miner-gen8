@@ -1,3 +1,98 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:4b9f45158c83d48b114a82afa5efbdf846d82afd8363e0aea8fc41f713e9acee
-size 1693
+{
+  "version": "gen8lgbm_v1",
+  "feature_names": [
+    "actor_entropy",
+    "aggression_ratio",
+    "check_ratio",
+    "players_mean",
+    "players_std",
+    "raise_bb_std",
+    "raise_ratio",
+    "street_depth_mean",
+    "street_depth_std",
+    "street_entropy"
+  ],
+  "removed_features": [
+    "action_entropy",
+    "actions_per_hand_mean",
+    "actions_per_hand_std",
+    "actions_total",
+    "bet_bb_mean",
+    "bet_bb_std",
+    "bet_ratio",
+    "call_ratio",
+    "chunk_size",
+    "fold_ratio",
+    "pot_mean",
+    "pot_std",
+    "raise_bb_mean",
+    "showdown_rate"
+  ],
+  "all_feature_names": [
+    "action_entropy",
+    "actions_per_hand_mean",
+    "actions_per_hand_std",
+    "actions_total",
+    "actor_entropy",
+    "aggression_ratio",
+    "bet_bb_mean",
+    "bet_bb_std",
+    "bet_ratio",
+    "call_ratio",
+    "check_ratio",
+    "chunk_size",
+    "fold_ratio",
+    "players_mean",
+    "players_std",
+    "pot_mean",
+    "pot_std",
+    "raise_bb_mean",
+    "raise_bb_std",
+    "raise_ratio",
+    "showdown_rate",
+    "street_depth_mean",
+    "street_depth_std",
+    "street_entropy"
+  ],
+  "keep_mask": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true
+  ],
+  "n_estimators_used": 249,
+  "train_files": [
+    "benchmark_2026-04-30",
+    "benchmark_2026-05-01",
+    "benchmark_2026-05-02",
+    "benchmark_2026-05-03"
+  ],
+  "holdout_file": [
+    "benchmark_2026-05-04",
+    "benchmark_2026-05-05"
+  ],
+  "score_logic": {
+    "chunk_size_min": 40,
+    "chunk_size_max": 80
+  }
+}
